@@ -2,8 +2,8 @@
 ## Objective : Create a login page using PUG Template Engine, display details of user by retrieving from Cookie in NodeJS, Load CSS files using express.static() method and need a UI.
 
 ## Contribution
-### D.Vamsi - Class Id 9 :
-### Goutham G - Class Id 11 : 
+### D.Vamsi - Class Id 9 :20%
+### Goutham G - Class Id 11 : 80%
 
 ## First we have a login page 
 ### It contains two input fields for username and password and a submit button . 
